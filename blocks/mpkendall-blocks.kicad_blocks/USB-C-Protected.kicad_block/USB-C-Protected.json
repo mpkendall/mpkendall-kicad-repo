@@ -1,7 +1,5 @@
 {
-"description": "usb-c receptacle with JLCPCB part numbers",
-"keywords": "usb-c, usb, protect",
-"fields": {
-"LCSC": ""
-}
+"description": "usb c receptacle with esd protection",
+"keywords": "usb usb-c protect",
+"fields": {}
 }

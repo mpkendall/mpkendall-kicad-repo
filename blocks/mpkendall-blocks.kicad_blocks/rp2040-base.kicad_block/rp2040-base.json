@@ -1,5 +1,5 @@
 {
-"description": "base rp2040 design with JLCPCB part numbers",
-"keywords": "rp2040, raspberry pi, rp",
+"description": "rp2040 template circuit",
+"keywords": "rp rp2040 mcu",
 "fields": {}
 }
