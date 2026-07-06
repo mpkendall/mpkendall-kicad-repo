@@ -9,7 +9,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 4.572 -7.874 0)
+			(at 4.572 37.846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19,7 +19,7 @@
 			)
 		)
 		(property "Value" "AP6212"
-			(at 7.366 -9.906 0)
+			(at 7.366 35.814 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29,7 +29,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 0 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -40,7 +40,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C2798300.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=FAAPBFUAEllaAlZUTgUNA1cEE1lWUV0DFAQKVFFREgUxVlNeRFJYVlVeR1VcUjsOAxUeFF5JWBYZEEoBGA4JCwFIFA4DSA%3D%3D"
-			(at 0 0 0)
+			(at 0 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -51,7 +51,7 @@
 			)
 		)
 		(property "Description" "WiFi module"
-			(at 0 0 0)
+			(at 0 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -63,8 +63,8 @@
 		)
 		(symbol "AP6212_1_1"
 			(rectangle
-				(start -16.51 -11.43)
-				(end 16.51 -82.55)
+				(start -16.51 34.29)
+				(end 16.51 -36.83)
 				(stroke
 					(width 0)
 					(type solid)
@@ -74,7 +74,7 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 -86.36 90)
+				(at -2.54 -40.64 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -92,7 +92,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -20.32 180)
+				(at 20.32 25.4 180)
 				(length 3.81)
 				(name "WL_BT_ANT"
 					(effects
@@ -110,7 +110,7 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 -86.36 90)
+				(at -2.54 -40.64 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -129,7 +129,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -22.86 180)
+				(at 20.32 22.86 180)
 				(length 3.81)
 				(name "FM_RX"
 					(effects
@@ -147,7 +147,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -86.36 90)
+				(at 0 -40.64 90)
 				(length 3.81)
 				(hide yes)
 				(name "NC"
@@ -166,7 +166,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 -20.32 0)
+				(at -20.32 25.4 0)
 				(length 3.81)
 				(name "BT_WAKE"
 					(effects
@@ -184,7 +184,7 @@
 				)
 			)
 			(pin output line
-				(at -20.32 -22.86 0)
+				(at -20.32 22.86 0)
 				(length 3.81)
 				(name "BT_HOST_WAKE"
 					(effects
@@ -202,7 +202,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -86.36 90)
+				(at 0 -40.64 90)
 				(length 3.81)
 				(hide yes)
 				(name "NC"
@@ -221,7 +221,7 @@
 				)
 			)
 			(pin power_in line
-				(at -1.27 -7.62 270)
+				(at -1.27 38.1 270)
 				(length 3.81)
 				(name "VBAT"
 					(effects
@@ -239,7 +239,7 @@
 				)
 			)
 			(pin input line
-				(at 20.32 -27.94 180)
+				(at 20.32 17.78 180)
 				(length 3.81)
 				(name "XTAL_IN"
 					(effects
@@ -257,7 +257,7 @@
 				)
 			)
 			(pin output line
-				(at 20.32 -30.48 180)
+				(at 20.32 15.24 180)
 				(length 3.81)
 				(name "XTAL_OUT"
 					(effects
@@ -275,7 +275,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 -30.48 0)
+				(at -20.32 15.24 0)
 				(length 3.81)
 				(name "WL_REG_ON"
 					(effects
@@ -293,7 +293,7 @@
 				)
 			)
 			(pin output line
-				(at -20.32 -33.02 0)
+				(at -20.32 12.7 0)
 				(length 3.81)
 				(name "WL_HOST_WAKE"
 					(effects
@@ -311,7 +311,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -48.26 0)
+				(at -20.32 -2.54 0)
 				(length 3.81)
 				(name "SDIO_DATA_2"
 					(effects
@@ -329,7 +329,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -50.8 0)
+				(at -20.32 -5.08 0)
 				(length 3.81)
 				(name "SDIO_DATA_3"
 					(effects
@@ -347,7 +347,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -38.1 0)
+				(at -20.32 7.62 0)
 				(length 3.81)
 				(name "SDIO_DATA_CMD"
 					(effects
@@ -365,7 +365,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -40.64 0)
+				(at -20.32 5.08 0)
 				(length 3.81)
 				(name "SDIO_DATA_CLK"
 					(effects
@@ -383,7 +383,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -43.18 0)
+				(at -20.32 2.54 0)
 				(length 3.81)
 				(name "SDIO_DATA_0"
 					(effects
@@ -401,7 +401,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -45.72 0)
+				(at -20.32 0 0)
 				(length 3.81)
 				(name "SDIO_DATA_1"
 					(effects
@@ -419,7 +419,7 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 -86.36 90)
+				(at -2.54 -40.64 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -438,7 +438,7 @@
 				)
 			)
 			(pin power_in line
-				(at 20.32 -40.64 180)
+				(at 20.32 5.08 180)
 				(length 3.81)
 				(name "VIN_LDO_OUT"
 					(effects
@@ -456,7 +456,7 @@
 				)
 			)
 			(pin power_in line
-				(at 1.27 -7.62 270)
+				(at 1.27 38.1 270)
 				(length 3.81)
 				(name "VDDIO"
 					(effects
@@ -474,7 +474,7 @@
 				)
 			)
 			(pin power_in line
-				(at 20.32 -43.18 180)
+				(at 20.32 2.54 180)
 				(length 3.81)
 				(name "VIN_LDO"
 					(effects
@@ -492,7 +492,7 @@
 				)
 			)
 			(pin input line
-				(at 20.32 -35.56 180)
+				(at 20.32 10.16 180)
 				(length 3.81)
 				(name "LPO"
 					(effects
@@ -510,7 +510,7 @@
 				)
 			)
 			(pin output line
-				(at -20.32 -63.5 0)
+				(at -20.32 -17.78 0)
 				(length 3.81)
 				(name "PCM_OUT"
 					(effects
@@ -528,7 +528,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -55.88 0)
+				(at -20.32 -10.16 0)
 				(length 3.81)
 				(name "PCM_CLK"
 					(effects
@@ -546,7 +546,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 -60.96 0)
+				(at -20.32 -15.24 0)
 				(length 3.81)
 				(name "PCM_IN"
 					(effects
@@ -564,7 +564,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -58.42 0)
+				(at -20.32 -12.7 0)
 				(length 3.81)
 				(name "PCM_SYNC"
 					(effects
@@ -582,7 +582,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -86.36 90)
+				(at 0 -40.64 90)
 				(length 3.81)
 				(hide yes)
 				(name "NC"
@@ -601,7 +601,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -86.36 90)
+				(at 0 -40.64 90)
 				(length 3.81)
 				(hide yes)
 				(name "NC"
@@ -620,7 +620,7 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 -86.36 90)
+				(at -2.54 -40.64 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -639,7 +639,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -86.36 90)
+				(at 0 -40.64 90)
 				(length 3.81)
 				(hide yes)
 				(name "NC"
@@ -658,7 +658,7 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 -86.36 90)
+				(at -2.54 -40.64 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -677,7 +677,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 -25.4 0)
+				(at -20.32 20.32 0)
 				(length 3.81)
 				(name "BT_RST_N"
 					(effects
@@ -695,7 +695,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -86.36 90)
+				(at 0 -40.64 90)
 				(length 3.81)
 				(hide yes)
 				(name "NC"
@@ -714,7 +714,7 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 -86.36 90)
+				(at -2.54 -40.64 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -733,7 +733,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -86.36 90)
+				(at 0 -40.64 90)
 				(length 3.81)
 				(hide yes)
 				(name "NC"
@@ -752,7 +752,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -86.36 90)
+				(at 0 -40.64 90)
 				(length 3.81)
 				(hide yes)
 				(name "NC"
@@ -771,7 +771,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -50.8 180)
+				(at 20.32 -5.08 180)
 				(length 3.81)
 				(name "GPIO2"
 					(effects
@@ -789,7 +789,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -48.26 180)
+				(at 20.32 -2.54 180)
 				(length 3.81)
 				(name "GPIO1"
 					(effects
@@ -807,7 +807,7 @@
 				)
 			)
 			(pin output line
-				(at -20.32 -68.58 0)
+				(at -20.32 -22.86 0)
 				(length 3.81)
 				(name "UART_RTS_N"
 					(effects
@@ -825,7 +825,7 @@
 				)
 			)
 			(pin output line
-				(at -20.32 -73.66 0)
+				(at -20.32 -27.94 0)
 				(length 3.81)
 				(name "UART_TXD"
 					(effects
@@ -843,7 +843,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 -76.2 0)
+				(at -20.32 -30.48 0)
 				(length 3.81)
 				(name "UART_RXD"
 					(effects
@@ -861,7 +861,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 -71.12 0)
+				(at -20.32 -25.4 0)
 				(length 3.81)
 				(name "UART_CTS_N"
 					(effects
@@ -879,7 +879,7 @@
 				)
 			)
 			(pin output line
-				(at 20.32 -55.88 180)
+				(at 20.32 -10.16 180)
 				(length 3.81)
 				(name "TP1"
 					(effects
@@ -897,7 +897,7 @@
 				)
 			)
 			(pin output line
-				(at 20.32 -58.42 180)
+				(at 20.32 -12.7 180)
 				(length 3.81)
 				(name "TP2"
 					(effects
@@ -915,7 +915,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -86.36 90)
+				(at 0 -40.64 90)
 				(length 3.81)
 				(hide yes)
 				(name "NC"
