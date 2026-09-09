@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at -3.81 -31.75 0)
 		(layer "F.SilkS")
-		(uuid "b738e108-7163-49f1-a0ab-94e36313a8b9")
+		(uuid "2b0bf332-1946-490b-9e99-86a7e028d611")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "BAT_BK-53"
 		(at -1.27 31.75 0)
 		(layer "F.Fab")
-		(uuid "a951da75-9ed3-42ca-860e-5a61d3521ef2")
+		(uuid "8643fc06-c1c8-4cdc-aad4-89643c9352ec")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a17a62b6-72fb-4938-87e6-a35fd9d42d46")
+		(uuid "081e56a7-f8e6-43f7-8410-06d26cca6258")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "523f3a4e-a971-4cce-b205-e4f2861b6e96")
+		(uuid "27800290-afa2-4764-9df0-43b3c688a5bc")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -280,26 +280,6 @@
 		(uuid "ccbe8852-d2d8-4010-8a7b-591bfae9dc69")
 	)
 	(fp_line
-		(start -7.125 -30.425)
-		(end -7.125 30.425)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "f4132b16-7fc5-4ce3-a466-97ef4f30b9d8")
-	)
-	(fp_line
-		(start -7.125 30.425)
-		(end 7.125 30.425)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "fdb5dd62-4900-4b26-9379-1c006ed4331b")
-	)
-	(fp_line
 		(start 7.125 -30.425)
 		(end -7.125 -30.425)
 		(stroke
@@ -309,15 +289,38 @@
 		(layer "F.CrtYd")
 		(uuid "45c9dfb4-2f63-4d4c-a531-6706e0a0604a")
 	)
-	(fp_line
-		(start 7.125 30.425)
-		(end 7.125 -30.425)
+	(fp_rect
+		(start -7.125 -30.425)
+		(end 7.125 -13)
 		(stroke
 			(width 0.05)
-			(type solid)
+			(type default)
 		)
+		(fill no)
 		(layer "F.CrtYd")
-		(uuid "57bde791-0d7f-4e59-9187-6b0819e58237")
+		(uuid "d661340c-82f7-4c41-aa8c-6e02a24d970e")
+	)
+	(fp_rect
+		(start -7.125 -13)
+		(end 7.125 -13)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "199c297b-9203-4633-8c80-0f0b428ad935")
+	)
+	(fp_rect
+		(start -7.125 12.925)
+		(end 7.125 30.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2b07bbb1-99fe-4bbb-b30e-622e5ec1aa03")
 	)
 	(fp_line
 		(start -6.875 -24.115)
@@ -698,4 +701,26 @@
 		(uuid "0c55bd24-f292-48f5-b3aa-318615b16458")
 	)
 	(embedded_fonts no)
+	(model "/home/mpkendall/Downloads/ee/BK_53/BK-53.step"
+		(offset
+			(xyz 0 21 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+	(model "/home/mpkendall/Downloads/ee/BK_53/BK-53.step"
+		(offset
+			(xyz 0 -21 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -180)
+		)
+	)
 )
